@@ -1,20 +1,20 @@
 {
-  "name": "sandbox_fusion",
-  "package": "sandbox-fusion",
-  "version": "1.0.0",
-  "title": "مكتبة sandbox_fusion — مكتبة sandbox_fusion للغة APL للغة APL",
-  "description": "مكتبة sandbox_fusion للغة APL. كلمات عربية للغة APL تلف حزمة sandbox_fusion.",
-  "entry": "sandbox_fusion_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "sandbox-fusion"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "sandbox_fusion"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-sandbox_fusion"
+ "name": "sandbox_fusion",
+ "package": "sandbox-fusion",
+ "version": "1.0.0",
+ "title": "مكتبة sandbox_fusion للغة APL",
+ "description": "مكتبة sandbox_fusion للغة APL. كلمات عربية للغة APL تلف حزمة sandbox_fusion.",
+ "entry": "sandbox_fusion_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "sandbox-fusion"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "sandbox_fusion"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-sandbox_fusion"
 }
