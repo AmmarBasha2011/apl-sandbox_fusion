@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة sandbox_fusion للغة APL
 
 مكتبة sandbox_fusion للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `sandbox_fusion`.
